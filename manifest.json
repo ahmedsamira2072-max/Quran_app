@@ -1,0 +1,18 @@
+{
+  "name": "مصحف وأذكار",
+  "short_name": "مصحف وأذكار",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0f172a",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/4358/4358666.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
